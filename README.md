@@ -12,6 +12,10 @@
 Yingpai Liu, Guoqing Lv, Zeyu Zhang, Ziyan Fu, Guo Yuan, Jiale Ding, Shuhan Wang, Yingjie Ma, Yaqi Song, Xiaoshuang Zhao, Mao Ye, Yonghui Wang, Zongxiao Zhang. "Latitudinal Variation in Estuarine Archaeal Biogeography: Deterministic vs. Stochastic Assembly Processes and Network Stability Across China’s Coastal Ecosystems". *Microorganisms* 2026, 14(4), 752.
 DOI: [10.3390/microorganisms14040752](https://doi.org/10.3390/microorganisms14040752) · Europe PMC: [PMC13118616](https://europepmc.org/article/PMC/PMC13118616)
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Table
 
 Table 2 lists the 27 treatments of a microcosm experiment (3 temperatures × 3 Fe<sup>3+</sup> levels × 3 NO<sub>2</sub><sup>−</sup> levels). Its caption is "The combination of controlled laboratory experiments and effects on archaeal richness." Section 2.3 (Microcosm Experiments) describes it:
@@ -173,7 +177,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Funding statement). "This work was supported by the National Natural Science Foundation of China Joint Fund for Young Scholars (Xinjiang) (U25A7014), the Natural Science Foundation of Xinjiang Uygur Autonomous Region (2025D01B68). And was jointly supported by the Doctoral Research Foundation of Xinjiang Normal University (XJNUZBS2423), and Tianchi Talents (Xinjiang) Plan Project (Young Doctor)."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
